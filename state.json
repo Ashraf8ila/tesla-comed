@@ -6,14 +6,6 @@
     "last_price_time": "2026-12-03T17:15:23.809544",
     "config_history": [
         {
-            "timestamp": "2026-11-01T01:34:57.652606",
-            "updated_by": "riazyusuff@icloud.com",
-            "changes": [
-                "Set Alert Threshold: 4.0",
-                "Set Charge Threshold: 1.0"
-            ]
-        },
-        {
             "timestamp": "2026-11-02T03:55:17.075343",
             "updated_by": "riazyusuff@icloud.com",
             "changes": [
@@ -159,6 +151,14 @@
         },
         {
             "timestamp": "2026-12-03T23:18:02.008983",
+            "updated_by": "riazclaude",
+            "changes": [
+                "Set Alert Threshold: 4.0",
+                "Set Charge Threshold: 0.0"
+            ]
+        },
+        {
+            "timestamp": "2026-12-03T23:18:04.103797",
             "updated_by": "riazclaude",
             "changes": [
                 "Set Alert Threshold: 4.0",
