@@ -1,9 +1,9 @@
 {
-    "last_notification_time": 1797005419.5142293,
+    "last_notification_time": 1797005720.626861,
     "last_charge_command_time": 0,
     "charging_recommended": false,
-    "last_detected_price": 2.2,
-    "last_price_time": "2026-12-11T10:10:19.514579",
+    "last_detected_price": 2.3,
+    "last_price_time": "2026-12-11T10:15:20.627244",
     "config_history": [
         {
             "timestamp": "2026-11-05T01:31:39.595705",
