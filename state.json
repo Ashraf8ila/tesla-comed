@@ -6,14 +6,6 @@
     "last_price_time": "2026-12-12T17:45:18.693760",
     "config_history": [
         {
-            "timestamp": "2026-11-17T05:01:30.860452",
-            "updated_by": "riazclaude",
-            "changes": [
-                "Set Alert Threshold: 4.0",
-                "Set Charge Threshold: 1.5"
-            ]
-        },
-        {
             "timestamp": "2026-11-17T05:01:37.931026",
             "updated_by": "riazclaude",
             "changes": [
@@ -159,6 +151,14 @@
         },
         {
             "timestamp": "2026-12-12T23:36:21.525209",
+            "updated_by": "riazclaude",
+            "changes": [
+                "Set Alert Threshold: 4.0",
+                "Set Charge Threshold: 0.0"
+            ]
+        },
+        {
+            "timestamp": "2026-12-12T23:45:56.640640",
             "updated_by": "riazclaude",
             "changes": [
                 "Set Alert Threshold: 4.0",
